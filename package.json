@@ -1,0 +1,24 @@
+{
+  "name": "liveboard",
+  "version": "1.0.0",
+  "description": "A real, multi-user Kanban board with drag-and-drop persistence, JWT authentication, and Express/MongoDB backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["kanban", "fullstack", "express", "mongodb", "jwt", "vanillajs"],
+  "author": "Meghana1826",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
